@@ -1,9 +1,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Bizvera\n"
+"Project-Id-Version: Bizvera Pro\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-01-13 09:21+0000\n"
+"POT-Creation-Date: 2026-01-22 09:11+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -20,8 +20,12 @@ msgstr ""
 msgid " for Your Growth"
 msgstr ""
 
-#: patterns/banner.php:63
+#: patterns/banner-pro.php:100 patterns/banner.php:63
 msgid "+1 (555) 9876543"
+msgstr ""
+
+#: patterns/banner-pro.php:17
+msgid "+1987 123456"
 msgstr ""
 
 #: patterns/contact.php:130
@@ -56,11 +60,15 @@ msgstr ""
 msgid "About Us"
 msgstr ""
 
+#: patterns/about-us-pro.php:45
+msgid "Academic Excellence"
+msgstr ""
+
 #: patterns/banner.php:34
 msgid "Achieving"
 msgstr ""
 
-#: functions.php:114
+#: functions.php:119
 msgid "Admin Icon"
 msgstr ""
 
@@ -79,24 +87,32 @@ msgid ""
 "dolor purus eveniet magnam vero."
 msgstr ""
 
-#: patterns/404.php:26
-msgid "Back to Home"
+#: patterns/testimonials-pro.php:31
+msgid ""
+"Architecto autem facilis conse quuntur rerum nemo! Torquent non, nostrum "
+"quis vestibulum magnis? Quos praesentium netus. Gravida, eros, ridiculus "
+"dolor purus eveniet magnam vero.”"
 msgstr ""
 
-#. Name of the theme
-msgid "Bizvera"
+#: patterns/404.php:26
+msgid "Back to Home"
 msgstr ""
 
 #: inc/block-patterns.php:19
 msgid "bizvera"
 msgstr ""
 
+#. Name of the theme
+#: inc/block-patterns.php:20
+msgid "Bizvera Pro"
+msgstr ""
+
 #. Description of the theme
 msgid ""
-"Bizvera is a powerful, modern Full Site Editing (FSE) WordPress theme built "
-"for businesses, consulting firms, agencies, startups, and technology-driven "
-"companies. Designed with flexibility and performance in mind, Bizvera is "
-"ideal for corporate websites, digital marketing agencies, SaaS products, "
+"Bizvera Pro is a powerful, modern Full Site Editing (FSE) WordPress theme "
+"built for businesses, consulting firms, agencies, startups, and technology-"
+"driven companies. Designed with flexibility and performance in mind, Bizvera "
+"is ideal for corporate websites, digital marketing agencies, SaaS products, "
 "fintech services, IT solutions, and professional service providers—no coding "
 "required. With full-site editing support, you can easily customize every "
 "part of your website, including headers, footers, templates, and global "
@@ -111,6 +127,10 @@ msgid ""
 "//demos.trendthemeswp.com/bizvera"
 msgstr ""
 
+#: inc/tgm-plugin/tgmpa-hook.php:69
+msgid "Blocks Animation"
+msgstr ""
+
 #: patterns/contact.php:126
 msgid "Call Direct"
 msgstr ""
@@ -119,7 +139,16 @@ msgstr ""
 msgid "Categories"
 msgstr ""
 
-#: patterns/features.php:81
+#: patterns/testimonials-pro.php:69 patterns/testimonials-pro.php:117
+#: patterns/testimonials-pro.php:165
+msgid "CFO, Greenway Logistics"
+msgstr ""
+
+#: patterns/portfolio-pro.php:40
+msgid "Clients Empowered"
+msgstr ""
+
+#: patterns/features-pro.php:89 patterns/features.php:81
 msgid "Collaboration"
 msgstr ""
 
@@ -265,6 +294,12 @@ msgstr ""
 msgid "Contact Us"
 msgstr ""
 
+#: patterns/faq-pro.php:60
+msgid ""
+"Contact us via our website or phone. Well schedule a free consultation to "
+"understand your needs and recommend the best way forward."
+msgstr ""
+
 #: patterns/footer.php:73
 msgid "Cookies Policy"
 msgstr ""
@@ -301,7 +336,11 @@ msgstr ""
 msgid "Daniel Chen"
 msgstr ""
 
-#: patterns/banner.php:51
+#: patterns/testimonials-pro.php:65
+msgid "Daniel Kim"
+msgstr ""
+
+#: patterns/banner-pro.php:88 patterns/banner.php:51
 msgid "Data-driven decision support"
 msgstr ""
 
@@ -309,12 +348,14 @@ msgstr ""
 msgid "David Wilson"
 msgstr ""
 
+#: patterns/services-pro.php:55 patterns/services-pro.php:77
+#: patterns/services-pro.php:101 patterns/services-pro.php:123
 #: patterns/services.php:55 patterns/services.php:77 patterns/services.php:101
 #: patterns/services.php:123
 msgid "Details"
 msgstr ""
 
-#: patterns/services.php:68
+#: patterns/services-pro.php:68 patterns/services.php:68
 msgid "Digital Marketing"
 msgstr ""
 
@@ -322,19 +363,39 @@ msgstr ""
 msgid "Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem."
 msgstr ""
 
+#: patterns/banner-pro.php:71
+msgid "Education"
+msgstr ""
+
 #: patterns/testimonials.php:224
 msgid "Emily Johnson"
 msgstr ""
 
-#: patterns/banner.php:47
+#: patterns/testimonials-pro.php:113
+msgid "Emma Parker"
+msgstr ""
+
+#: patterns/banner-pro.php:71
+msgid "Empowering Futures Through"
+msgstr ""
+
+#: patterns/banner-pro.php:84 patterns/banner.php:47
 msgid "Enhanced customer engagement strategies"
 msgstr ""
 
-#: patterns/banner.php:58
+#: inc/tgm-plugin/tgmpa-hook.php:64
+msgid "Essential Blocks"
+msgstr ""
+
+#: patterns/about-us-pro.php:87
+msgid "Experienced Faculty"
+msgstr ""
+
+#: patterns/banner-pro.php:95 patterns/banner.php:58
 msgid "Explore Our Services"
 msgstr ""
 
-#: patterns/faq.php:16
+#: patterns/faq-pro.php:16 patterns/faq.php:16
 msgid "FAQ"
 msgstr ""
 
@@ -347,7 +408,7 @@ msgctxt "Font family name"
 msgid "Inter"
 msgstr ""
 
-#: patterns/faq.php:21 patterns/faq.php:26
+#: patterns/faq-pro.php:21 patterns/faq.php:21 patterns/faq.php:26
 msgid "Freequently Asked Questions."
 msgstr ""
 
@@ -367,7 +428,7 @@ msgstr ""
 msgid "Gallery"
 msgstr ""
 
-#: patterns/banner.php:22
+#: patterns/banner-pro.php:60 patterns/banner.php:22
 msgid "Get Started"
 msgstr ""
 
@@ -431,8 +492,12 @@ msgctxt "Gradient name"
 msgid "Vertical soft sandstone to white"
 msgstr ""
 
-#: patterns/features.php:49
+#: patterns/features-pro.php:53 patterns/features.php:49
 msgid "Growth"
+msgstr ""
+
+#: patterns/about-us-pro.php:25
+msgid "Growth and Success"
 msgstr ""
 
 #: patterns/portfolio.php:52 patterns/portfolio.php:72
@@ -444,15 +509,27 @@ msgstr ""
 msgid "Home"
 msgstr ""
 
+#: patterns/faq-pro.php:59
+msgid "How do we get started?"
+msgstr ""
+
+#: patterns/faq-pro.php:41
+msgid "How do you work?"
+msgstr ""
+
 #. Author URI of the theme
 msgid "https://trendthemeswp.com"
 msgstr ""
 
 #. URI of the theme
-msgid "https://trendthemeswp.com/products/bizvera/"
+msgid "https://trendthemeswp.com/products/bizvera-pro/"
 msgstr ""
 
-#: patterns/contact.php:67
+#: patterns/portfolio-pro.php:46
+msgid "Industry Consultants"
+msgstr ""
+
+#: patterns/banner-pro.php:21 patterns/contact.php:67
 msgid "info@example.com"
 msgstr ""
 
@@ -460,7 +537,8 @@ msgstr ""
 msgid "Informations"
 msgstr ""
 
-#: patterns/features.php:33
+#: patterns/features-pro.php:35 patterns/features.php:33
+#: patterns/services-pro.php:23
 msgid "Innovation"
 msgstr ""
 
@@ -468,7 +546,11 @@ msgstr ""
 msgid "Innovation Solutions We provide"
 msgstr ""
 
-#: patterns/features.php:65
+#: patterns/about-us-pro.php:65
+msgid "Innovative Learning"
+msgstr ""
+
+#: patterns/features-pro.php:71 patterns/features.php:65
 msgid "Integrity"
 msgstr ""
 
@@ -482,10 +564,19 @@ msgstr ""
 msgid "James Paul"
 msgstr ""
 
+#: patterns/blogs.php:18
+msgid "latest from our Blogs"
+msgstr ""
+
 #: patterns/our-team.php:73
 msgid "Lead Developer"
 msgstr ""
 
+#: patterns/banner-pro.php:71
+msgid "Leadership"
+msgstr ""
+
+#: patterns/about-us-pro.php:120 patterns/portfolio-pro.php:30
 #: patterns/portfolio.php:30
 msgid "Learn More"
 msgstr ""
@@ -502,7 +593,7 @@ msgstr ""
 msgid "Links"
 msgstr ""
 
-#: patterns/services.php:114
+#: patterns/services-pro.php:114 patterns/services.php:114
 msgid "Market Research"
 msgstr ""
 
@@ -510,7 +601,7 @@ msgstr ""
 msgid "Meet Our Experts"
 msgstr ""
 
-#: patterns/features.php:13
+#: patterns/features-pro.php:13 patterns/features.php:13
 msgid "Mission"
 msgstr ""
 
@@ -518,33 +609,43 @@ msgstr ""
 msgid "mon-sat: (8AM -7 PM)"
 msgstr ""
 
-#: patterns/services.php:16
+#: patterns/services-pro.php:16 patterns/services.php:16
 msgid ""
 "Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur "
 "velit"
 msgstr ""
 
-#: patterns/banner.php:38
+#: patterns/blogs.php:13
+msgid "Our Blogs"
+msgstr ""
+
+#: patterns/banner-pro.php:75 patterns/banner.php:38
 msgid ""
 "Our dedicated team provides exceptional service to help you reach your "
 "business goals effectively."
 msgstr ""
 
-#: patterns/portfolio.php:14
+#: patterns/faq-pro.php:54
+msgid ""
+"Our fees depend on project scope, duration, and complexity. We offer "
+"transparent pricing with flexible packages to match your budget and needs."
+msgstr ""
+
+#: patterns/portfolio-pro.php:14 patterns/portfolio.php:14
 msgid "Our growth in numbers"
 msgstr ""
 
-#: patterns/services.php:27
+#: patterns/services-pro.php:27 patterns/services.php:27
 msgid ""
 "Our team delivers cutting-edge strategies to help you achieve your goals. "
 "Discover how our tailored services can benefit your business."
 msgstr ""
 
-#: patterns/features.php:13
+#: patterns/features-pro.php:13 patterns/features.php:13
 msgid "Our Vision "
 msgstr ""
 
-#: patterns/banner.php:34
+#: patterns/about-us-pro.php:107 patterns/banner.php:34
 msgid "Outstanding Results"
 msgstr ""
 
@@ -566,9 +667,24 @@ msgctxt "Pattern title"
 msgid "About Us"
 msgstr ""
 
+#: patterns/about-us-pro.php:2
+msgctxt "Pattern title"
+msgid "About us Pro"
+msgstr ""
+
 #: patterns/banner.php:2
 msgctxt "Pattern title"
 msgid "Banner"
+msgstr ""
+
+#: patterns/banner-pro.php:2
+msgctxt "Pattern title"
+msgid "Banner Pro"
+msgstr ""
+
+#: patterns/blogs.php:2
+msgctxt "Pattern title"
+msgid "Blogs"
 msgstr ""
 
 #: patterns/contact.php:2
@@ -581,9 +697,19 @@ msgctxt "Pattern title"
 msgid "FAQ"
 msgstr ""
 
+#: patterns/faq-pro.php:2
+msgctxt "Pattern title"
+msgid "Faq Pro"
+msgstr ""
+
 #: patterns/features.php:2
 msgctxt "Pattern title"
 msgid "Features"
+msgstr ""
+
+#: patterns/features-pro.php:2
+msgctxt "Pattern title"
+msgid "Features Pro"
 msgstr ""
 
 #: patterns/footer.php:2
@@ -616,9 +742,19 @@ msgctxt "Pattern title"
 msgid "Portfolio"
 msgstr ""
 
+#: patterns/portfolio-pro.php:2
+msgctxt "Pattern title"
+msgid "Portfolio Pro"
+msgstr ""
+
 #: patterns/services.php:2
 msgctxt "Pattern title"
 msgid "Services"
+msgstr ""
+
+#: patterns/services-pro.php:2
+msgctxt "Pattern title"
+msgid "Services Pro"
 msgstr ""
 
 #: patterns/sidebar.php:2
@@ -631,7 +767,12 @@ msgctxt "Pattern title"
 msgid "Testimonials"
 msgstr ""
 
-#: patterns/services.php:92
+#: patterns/testimonials-pro.php:2
+msgctxt "Pattern title"
+msgid "Testimonials Pro"
+msgstr ""
+
+#: patterns/services-pro.php:92 patterns/services.php:92
 msgid "Performance Analysis"
 msgstr ""
 
@@ -649,6 +790,10 @@ msgstr ""
 msgid "Product Manager"
 msgstr ""
 
+#: patterns/portfolio-pro.php:54
+msgid "Professional Solutions"
+msgstr ""
+
 #: patterns/sidebar.php:29
 msgid "Recent post"
 msgstr ""
@@ -657,6 +802,26 @@ msgstr ""
 msgid "Returns"
 msgstr ""
 
+#: patterns/testimonials-pro.php:161
+msgid "Robert Johnson"
+msgstr ""
+
+#: patterns/banner-pro.php:25
+msgid "Rock Street, San Francisco"
+msgstr ""
+
+#: patterns/about-us-pro.php:49 patterns/about-us-pro.php:69
+msgid "Sed ut perspiciatis unde omnis iste natus error"
+msgstr ""
+
+#: patterns/about-us-pro.php:111
+msgid ""
+"Sed ut perspiciatis unde omnis iste natus error\n"
+"Sed ut perspiciatis unde omnis iste natus error"
+msgstr ""
+
+#: patterns/features-pro.php:39 patterns/features-pro.php:57
+#: patterns/features-pro.php:75 patterns/features-pro.php:93
 #: patterns/features.php:37 patterns/features.php:69 patterns/features.php:85
 msgid ""
 "Sed ut perspiciatis unde omnis iste natus error Pioneering solutions that "
@@ -669,6 +834,8 @@ msgid ""
 "challenge "
 msgstr ""
 
+#: patterns/services-pro.php:50 patterns/services-pro.php:72
+#: patterns/services-pro.php:96 patterns/services-pro.php:118
 #: patterns/services.php:50 patterns/services.php:72 patterns/services.php:96
 #: patterns/services.php:118
 msgid ""
@@ -676,7 +843,15 @@ msgid ""
 "challenge natus error Pioneering solutions that challenge"
 msgstr ""
 
-#: patterns/about-us.php:19 patterns/features.php:20 patterns/portfolio.php:18
+#: patterns/about-us-pro.php:91
+msgid ""
+"Sed ut perspiciatis unde omnis iste natus error Sed ut perspiciatis unde "
+"omnis iste natus error"
+msgstr ""
+
+#: patterns/about-us-pro.php:29 patterns/about-us.php:19
+#: patterns/features-pro.php:20 patterns/features.php:20
+#: patterns/portfolio-pro.php:18 patterns/portfolio.php:18
 msgid ""
 "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium "
 "doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore "
@@ -687,12 +862,20 @@ msgstr ""
 msgid "Send Email"
 msgstr ""
 
-#: patterns/services.php:12
+#: patterns/services-pro.php:12 patterns/services.php:12
 msgid "Services"
 msgstr ""
 
 #: patterns/footer.php:65
 msgid "Shipping Policy"
+msgstr ""
+
+#: patterns/banner-pro.php:71
+msgid "Skills"
+msgstr ""
+
+#: patterns/services-pro.php:23
+msgid "Solutions We provide"
 msgstr ""
 
 #: patterns/testimonials.php:114
@@ -703,15 +886,19 @@ msgstr ""
 msgid "Sophia Reynolds"
 msgstr ""
 
-#: patterns/portfolio.php:24
+#: patterns/portfolio-pro.php:24 patterns/portfolio.php:24
 msgid "Start Your Project"
 msgstr ""
 
-#: patterns/services.php:46
+#: patterns/about-us-pro.php:25
+msgid "Strategic Guidance"
+msgstr ""
+
+#: patterns/services-pro.php:46 patterns/services.php:46
 msgid "Strategic Planning"
 msgstr ""
 
-#: patterns/banner.php:43
+#: patterns/banner-pro.php:80 patterns/banner.php:43
 msgid "Streamlined operational Process"
 msgstr ""
 
@@ -752,6 +939,10 @@ msgstr ""
 msgid "Terms"
 msgstr ""
 
+#: patterns/testimonials-pro.php:13
+msgid "Testimonials"
+msgstr ""
+
 #: patterns/our-team.php:39
 msgid "Thomas Jensen"
 msgstr ""
@@ -770,13 +961,19 @@ msgstr ""
 
 #: patterns/our-team.php:17 patterns/our-team.php:28 patterns/our-team.php:47
 #: patterns/our-team.php:77 patterns/our-team.php:107
-#: patterns/testimonials.php:17
+#: patterns/testimonials-pro.php:23 patterns/testimonials.php:17
 msgid ""
 "Ut varius tincidunt libero. Curabitur at lacus ac velit ornare lobortis. "
 "Phasellus dolor. Vestibulum"
 msgstr ""
 
-#: patterns/faq.php:30
+#: patterns/blogs.php:23
+msgid ""
+"Ut varius tincidunt libero. Curabitur at lacus ac velit ornare lobortis. "
+"Phasellus dolor. Vestibulum "
+msgstr ""
+
+#: patterns/faq-pro.php:26 patterns/faq.php:30
 msgid ""
 "Ut varius tincidunt libero. Curabitur at lacus ac velit ornare lobortis. "
 "Phasellus dolor. Vestibulum ante ipsum primis in faucibus orci luctus et"
@@ -786,6 +983,57 @@ msgstr ""
 msgid "Visit Our College"
 msgstr ""
 
-#: patterns/testimonials.php:12
+#: patterns/faq-pro.php:42
+msgid ""
+"We analyze your goals, assess challenges, develop custom strategies, and "
+"collaborate closely throughout implementation to ensure effective, "
+"sustainable, and result-driven solutions."
+msgstr ""
+
+#: patterns/faq-pro.php:36
+msgid ""
+"We offer strategic consulting, business planning, digital solutions, project "
+"management, and operational improvements tailored to help clients achieve "
+"measurable growth."
+msgstr ""
+
+#: patterns/faq-pro.php:48
+msgid ""
+"We serve a wide range of industries including finance, healthcare, "
+"technology, education, retail, and manufacturing with specialized, industry-"
+"specific consulting solutions."
+msgstr ""
+
+#: patterns/faq-pro.php:53
+msgid "What are your fees?"
+msgstr ""
+
+#: patterns/testimonials-pro.php:18 patterns/testimonials.php:12
 msgid "What out Clients say"
+msgstr ""
+
+#: patterns/faq-pro.php:47
+msgid "Which industries do you serve?"
+msgstr ""
+
+#: patterns/portfolio-pro.php:60
+msgid "Years of Consulting"
+msgstr ""
+
+#: patterns/testimonials-pro.php:79 patterns/testimonials-pro.php:127
+msgid ""
+"“Architecto autem facilis conse quuntur rerum nemo! Torquent non, nostrum "
+"quis vestibulum magnis? Quos praesentium netus. Gravida, eros, ridiculus "
+"dolor purus eveniet magnam vero.”"
+msgstr ""
+
+#: patterns/testimonials-pro.php:38 patterns/testimonials-pro.php:42
+#: patterns/testimonials-pro.php:46 patterns/testimonials-pro.php:50
+#: patterns/testimonials-pro.php:54 patterns/testimonials-pro.php:86
+#: patterns/testimonials-pro.php:90 patterns/testimonials-pro.php:94
+#: patterns/testimonials-pro.php:98 patterns/testimonials-pro.php:102
+#: patterns/testimonials-pro.php:134 patterns/testimonials-pro.php:138
+#: patterns/testimonials-pro.php:142 patterns/testimonials-pro.php:146
+#: patterns/testimonials-pro.php:150
+msgid "★"
 msgstr ""

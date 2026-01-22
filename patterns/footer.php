@@ -97,8 +97,8 @@
 <p class="has-base-color has-text-color has-link-color"><?php echo esc_html__('Terms', 'bizvera'); ?> &amp; <?php echo esc_html__('Conditions', 'bizvera'); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"style":{"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"textColor":"base"} -->
-<p class="has-base-color has-text-color has-link-color"><?php echo esc_html__('Contact Us', 'bizvera'); ?></p>
+<!-- wp:paragraph {"className":"bizora-scrool-top","style":{"elements":{"link":{"color":{"text":"var:preset|color|base"}}}},"textColor":"base"} -->
+<p class="bizora-scrool-top has-base-color has-text-color has-link-color"><?php echo esc_html__('Contact Us', 'bizvera'); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>

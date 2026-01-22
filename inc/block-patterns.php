@@ -17,6 +17,7 @@ function bizvera_register_block_patterns()
 {
 	$block_pattern_categories = array(
 		'bizvera' => array('label' => esc_html__('bizvera', 'bizvera')),
+		'bizvera-pro' => array('label' => esc_html__('Bizvera Pro', 'bizvera'))
 	);
 
 	/**
