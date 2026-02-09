@@ -1,5 +1,4 @@
 <?php
-
 /**
  * Functions and definitions
  *
@@ -8,7 +7,6 @@
  * @package bizvera
  * @since 1.0.0
  */
-
 /**
  * Enqueue the CSS files.
  *
@@ -63,31 +61,21 @@ function bizvera_styles()
 }
 add_action('wp_enqueue_scripts', 'bizvera_styles');
 
-// admin style
-function bizvera_admin_styles()
-{
-	wp_enqueue_style(
-		'bizvera-admin-style',
-		get_template_directory_uri() . '/assets/css/theme-info.css',
-		[],
-		wp_get_theme()->get('Version')
-	);
-}
-add_action('admin_enqueue_scripts', 'bizvera_admin_styles');
 
 // enqueue dashicons
 add_action('enqueue_block_assets', function (): void {
 	wp_enqueue_style('dashicons');
 });
 
-function bizvera_excerpt_length( $length ) {
+function corvona_excerpt_length( $length ) {
 
 	if ( is_admin() ) {
 		return $length;
 	}
 	return 20;
 }
-add_filter( 'excerpt_length', 'bizvera_excerpt_length' );
+add_filter( 'excerpt_length', 'corvona_excerpt_length' );
+
 
 
 // add block patterns

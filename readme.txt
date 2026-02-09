@@ -1,4 +1,4 @@
-=== bizvera ===
+=== Bizvera ===
 
 Contributors: Trendthemeswp
 Author: Trendthemeswp
