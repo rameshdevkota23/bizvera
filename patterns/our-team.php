@@ -40,8 +40,8 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"left","style":{"typography":{"lineHeight":"1.6","fontStyle":"normal","fontWeight":"900","fontSize":"14px"},"elements":{"link":{"color":{"text":"var:preset|color|assets-one"}}}},"textColor":"assets-one"} -->
-<p class="has-text-align-left has-assets-one-color has-text-color has-link-color" style="font-size:14px;font-style:normal;font-weight:900;line-height:1.6"></p>
-<?php echo esc_html__('', 'bizvera'); ?><!-- /wp:paragraph -->
+<p class="has-text-align-left has-assets-one-color has-text-color has-link-color" style="font-size:14px;font-style:normal;font-weight:900;line-height:1.6"><?php echo esc_html__('Lead Developer', 'bizvera'); ?></p>
+<!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"typography":{"fontSize":"14px"},"spacing":{"padding":{"top":"var:preset|spacing|40"}}}} -->
 <p style="padding-top:var(--wp--preset--spacing--40);font-size:14px"><?php echo esc_html__('Ut varius tincidunt libero. Curabitur at lacus ac velit ornare lobortis. Phasellus dolor. Vestibulum', 'bizvera'); ?></p>

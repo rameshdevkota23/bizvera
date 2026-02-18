@@ -52,7 +52,7 @@
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":{"top":"0"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"spacing":{"padding":{"left":"var:preset|spacing|40","right":"var:preset|spacing|40","top":"2px","bottom":"2px"}}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" style="padding-top:2px;padding-right:var(--wp--preset--spacing--40);padding-bottom:2px;padding-left:var(--wp--preset--spacing--40)"><?php echo esc_html__('Details', 'bizvera'); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#" style="padding-top:2px;padding-right:var(--wp--preset--spacing--40);padding-bottom:2px;padding-left:var(--wp--preset--spacing--40)"><?php echo esc_html__('Details', 'bizvera'); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->
@@ -74,7 +74,7 @@
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":{"top":"0"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"spacing":{"padding":{"left":"var:preset|spacing|40","right":"var:preset|spacing|40","top":"2px","bottom":"2px"}}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" style="padding-top:2px;padding-right:var(--wp--preset--spacing--40);padding-bottom:2px;padding-left:var(--wp--preset--spacing--40)"><?php echo esc_html__('Details', 'bizvera'); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#" style="padding-top:2px;padding-right:var(--wp--preset--spacing--40);padding-bottom:2px;padding-left:var(--wp--preset--spacing--40)"><?php echo esc_html__('Details', 'bizvera'); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>
@@ -98,7 +98,7 @@
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":{"top":"0"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"spacing":{"padding":{"left":"var:preset|spacing|40","right":"var:preset|spacing|40","top":"2px","bottom":"2px"}}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" style="padding-top:2px;padding-right:var(--wp--preset--spacing--40);padding-bottom:2px;padding-left:var(--wp--preset--spacing--40)"><?php echo esc_html__('Details', 'bizvera'); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#" style="padding-top:2px;padding-right:var(--wp--preset--spacing--40);padding-bottom:2px;padding-left:var(--wp--preset--spacing--40)"><?php echo esc_html__('Details', 'bizvera'); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->
@@ -120,7 +120,7 @@
 
 <!-- wp:buttons {"style":{"spacing":{"blockGap":{"top":"0"}}},"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"style":{"spacing":{"padding":{"left":"var:preset|spacing|40","right":"var:preset|spacing|40","top":"2px","bottom":"2px"}}}} -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" style="padding-top:2px;padding-right:var(--wp--preset--spacing--40);padding-bottom:2px;padding-left:var(--wp--preset--spacing--40)"><?php echo esc_html__('Details', 'bizvera'); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#" style="padding-top:2px;padding-right:var(--wp--preset--spacing--40);padding-bottom:2px;padding-left:var(--wp--preset--spacing--40)"><?php echo esc_html__('Details', 'bizvera'); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>

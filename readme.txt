@@ -5,14 +5,14 @@ Author: Trendthemeswp
 Requires at least: 5.9
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 1.0.0
-Version: 1.0.0
+Stable tag: 1.0.1
+Version: 1.0.1
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, sticky-post, threaded-comments, translation-ready, wide-blocks, block-styles, blog, portfolio
 
 == Description ==
-Bizvera is a powerful, modern Full Site Editing (FSE) WordPress theme built for businesses, consulting firms, agencies, startups, and technology-driven companies. Designed with flexibility and performance in mind, Bizvera is ideal for corporate websites, digital marketing agencies, SaaS products, fintech services, IT solutions, and professional service providers—no coding required. With full-site editing support, you can easily customize every part of your website, including headers, footers, templates, and global styles, all using the WordPress block editor. Bizvera includes a rich collection of pre-designed templates, block patterns, and multiple style variations, allowing you to create a professional, high-quality website that matches your brand identity.Fully responsive, SEO-friendly, and optimized for speed, Bizvera ensures a seamless experience across all devices while helping your business stand out online. Whether you’re launching a startup or upgrading a corporate presence, Bizvera provides the perfect foundation for a clean, modern, and scalable website.  Check the real demo:  https://demos.trendthemeswp.com/bizvera
+BizVera is a Full Site Editing (FSE) WordPress theme designed for business and corporate websites. It supports block-based customization, responsive layouts, and includes patterns and templates for common business sections.  Check the real demo:  https://demos.trendthemeswp.com/bizvera
 
 == Installation ==
 
@@ -65,3 +65,5 @@ Image for theme screenshot, Copyright Pxhere
 = 1.0.0 =
 * Initial release
 
+= 1.0.1 =
+* Theme reviews issues fixed

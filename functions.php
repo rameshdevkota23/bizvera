@@ -41,8 +41,8 @@ if (! function_exists('bizvera_support')) :
 endif;
 add_action('after_setup_theme', 'bizvera_support');
 
-function bizvera_styles()
-{
+function bizvera_styles() {
+
 	wp_enqueue_style(
 		'bizvera-style',
 		get_stylesheet_uri(),
@@ -51,10 +51,10 @@ function bizvera_styles()
 	);
 
 	wp_enqueue_style(
-		'bizvera-font-awesome',
+		'font-awesome',
 		get_template_directory_uri() . '/assets/css/font-awesome/css/all.css',
 		[],
-		wp_get_theme()->get('Version')
+		'6.0'
 	);
 
 	wp_enqueue_style('dashicons');
@@ -62,19 +62,20 @@ function bizvera_styles()
 add_action('wp_enqueue_scripts', 'bizvera_styles');
 
 
+
 // enqueue dashicons
 add_action('enqueue_block_assets', function (): void {
 	wp_enqueue_style('dashicons');
 });
 
-function corvona_excerpt_length( $length ) {
+function bizvera_excerpt_length( $length ) {
 
 	if ( is_admin() ) {
 		return $length;
 	}
 	return 20;
 }
-add_filter( 'excerpt_length', 'corvona_excerpt_length' );
+add_filter( 'excerpt_length', 'bizvera_excerpt_length' );
 
 
 
